@@ -1,0 +1,802 @@
+[
+  {
+    "input": "[2026-02-22 08:13:23] WARNING: SensorMonitor: Issue occurred in module CORE on test bench TB-6 during test case TC-13",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-13 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:49] FATAL: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-2 during test case TC-12",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-12 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:46:27] FATAL: SensorMonitor: Issue occurred in module NETWORK on test bench TB-3 during test case TC-3",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-3 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:08:09] FATAL: ATEComm: Issue occurred in module NETWORK on test bench TB-3 during test case TC-12",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-12 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:11:31] WARNING: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-6 during test case TC-16",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-16 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:52:15] WARNING: ThermalSensor: Issue occurred in module NETWORK on test bench TB-9 during test case TC-28",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-28 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:04] ERROR: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-2 during test case TC-26",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-26 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:24] FATAL: ATEComm: Issue occurred in module NETWORK on test bench TB-6 during test case TC-3",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-3 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:07] ERROR: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-6 during test case TC-17",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-17 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-17.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:50:47] FATAL: ATEComm: Issue occurred in module NETWORK on test bench TB-6 during test case TC-24",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-24 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-24.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:43:34] FATAL: MemoryController: Issue occurred in module NETWORK on test bench TB-7 during test case TC-21",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-21 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-21.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:51:18] ERROR: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-8 during test case TC-22",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-22 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:38:04] FATAL: APIService: Issue occurred in module CACHE_L2 on test bench TB-1 during test case TC-26",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-26 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:49:40] FATAL: ATEComm: Issue occurred in module CACHE_L2 on test bench TB-5 during test case TC-7",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-7 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-7.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:45] FATAL: ATEComm: Issue occurred in module IO_PORT on test bench TB-7 during test case TC-15",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-15 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-15.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:46:37] WARNING: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-7 during test case TC-18",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-18 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-18.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:39] FATAL: APIService: Issue occurred in module NETWORK on test bench TB-8 during test case TC-9",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-9 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-9.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:25:24] ERROR: APIService: Issue occurred in module NETWORK on test bench TB-1 during test case TC-6",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-6 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:42:49] ERROR: ATEComm: Issue occurred in module IO_PORT on test bench TB-8 during test case TC-2",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-2 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:01:20] FATAL: ThermalSensor: Issue occurred in module NETWORK on test bench TB-9 during test case TC-20",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-20 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-20.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:47:24] WARNING: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-6 during test case TC-2",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-2 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:21:50] WARNING: ThermalSensor: Issue occurred in module CORE on test bench TB-1 during test case TC-1",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-1 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-1.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:18:42] FATAL: APIService: Issue occurred in module IO_PORT on test bench TB-2 during test case TC-29",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-29 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-29.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:43:10] WARNING: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-3 during test case TC-14",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-14 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-14.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:12:40] WARNING: ATEComm: Issue occurred in module IO_PORT on test bench TB-10 during test case TC-25",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-25 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:51:07] WARNING: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-3 during test case TC-2",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-2 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:20:48] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-10 during test case TC-22",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-22 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:00:29] WARNING: ATEComm: Issue occurred in module NETWORK on test bench TB-5 during test case TC-8",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-8 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-8.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:30:22] ERROR: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-4 during test case TC-26",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-26 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:17:55] FATAL: MemoryController: Issue occurred in module CACHE_L2 on test bench TB-5 during test case TC-14",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-14 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-14.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:54:01] WARNING: MemoryController: Issue occurred in module CORE on test bench TB-6 during test case TC-17",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-17 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-17.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:30:56] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-2 during test case TC-11",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-11 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:08] FATAL: SensorMonitor: Issue occurred in module NETWORK on test bench TB-5 during test case TC-28",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-28 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:09:44] FATAL: SensorMonitor: Issue occurred in module CORE on test bench TB-6 during test case TC-19",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-19 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:25:19] ERROR: ThermalSensor: Issue occurred in module CACHE_L2 on test bench TB-4 during test case TC-4",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-4 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-4.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:01:01] WARNING: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-10 during test case TC-13",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-13 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:58:14] FATAL: MemoryController: Issue occurred in module CORE on test bench TB-9 during test case TC-15",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-15 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-15.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:50:27] ERROR: ATEComm: Issue occurred in module NETWORK on test bench TB-5 during test case TC-11",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-11 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:07:54] WARNING: ATEComm: Issue occurred in module NETWORK on test bench TB-2 during test case TC-4",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-4 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-4.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:55:02] ERROR: MemoryController: Issue occurred in module IO_PORT on test bench TB-5 during test case TC-17",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-17 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-17.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:44:41] ERROR: APIService: Issue occurred in module NETWORK on test bench TB-2 during test case TC-15",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-15 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-15.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:52:22] FATAL: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-3 during test case TC-3",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-3 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:27:30] ERROR: ThermalSensor: Issue occurred in module IO_PORT on test bench TB-8 during test case TC-3",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-3 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:53:02] ERROR: APIService: Issue occurred in module CACHE_L1 on test bench TB-8 during test case TC-12",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-12 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:58:34] FATAL: APIService: Issue occurred in module NETWORK on test bench TB-3 during test case TC-17",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-17 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-17.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:05:57] WARNING: ATEComm: Issue occurred in module NETWORK on test bench TB-2 during test case TC-3",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-3 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:44:26] ERROR: FirmwareLoader: Issue occurred in module CORE on test bench TB-7 during test case TC-9",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-9 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-9.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:12:34] ERROR: ThermalSensor: Issue occurred in module CORE on test bench TB-6 during test case TC-16",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-16 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:10:04] FATAL: APIService: Issue occurred in module CACHE_L2 on test bench TB-2 during test case TC-8",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-8 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-8.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:48:00] FATAL: MemoryController: Issue occurred in module CORE on test bench TB-4 during test case TC-14",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-14 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-14.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:19:15] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-1 during test case TC-18",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-18 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-18.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:46:00] ERROR: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-5 during test case TC-25",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-25 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:42:30] ERROR: ATEComm: Issue occurred in module IO_PORT on test bench TB-6 during test case TC-6",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-6 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:42:00] WARNING: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-3 during test case TC-13",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-13 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:18:08] ERROR: ThermalSensor: Issue occurred in module NETWORK on test bench TB-1 during test case TC-18",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-18 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-18.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:49:09] WARNING: ATEComm: Issue occurred in module CORE on test bench TB-3 during test case TC-27",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-27 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-27.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:58:29] ERROR: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-9 during test case TC-2",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-2 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:53:19] ERROR: APIService: Issue occurred in module NETWORK on test bench TB-4 during test case TC-2",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-2 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:40:44] ERROR: APIService: Issue occurred in module NETWORK on test bench TB-5 during test case TC-23",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-23 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-23.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:34:13] FATAL: APIService: Issue occurred in module IO_PORT on test bench TB-1 during test case TC-11",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-11 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:54:38] ERROR: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-10 during test case TC-21",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-21 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-21.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:24:04] WARNING: APIService: Issue occurred in module CORE on test bench TB-4 during test case TC-27",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-27 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-27.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:42:13] WARNING: APIService: Issue occurred in module IO_PORT on test bench TB-7 during test case TC-5",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-5 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-5.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:32:39] ERROR: MemoryController: Issue occurred in module IO_PORT on test bench TB-10 during test case TC-7",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-7 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-7.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:30:15] WARNING: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-3 during test case TC-16",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-16 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:48:36] ERROR: MemoryController: Issue occurred in module IO_PORT on test bench TB-2 during test case TC-13",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-13 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:11] FATAL: ThermalSensor: Issue occurred in module IO_PORT on test bench TB-4 during test case TC-14",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-14 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-14.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:08:58] FATAL: ATEComm: Issue occurred in module IO_PORT on test bench TB-9 during test case TC-28",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-28 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:56:36] WARNING: MemoryController: Issue occurred in module CORE on test bench TB-2 during test case TC-30",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-30 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:30:34] FATAL: APIService: Issue occurred in module CACHE_L2 on test bench TB-10 during test case TC-6",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-6 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:51:54] FATAL: APIService: Issue occurred in module CORE on test bench TB-6 during test case TC-13",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-13 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:52:13] WARNING: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-8 during test case TC-4",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-4 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-4.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:18:24] WARNING: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-3 during test case TC-16",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-16 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:11] WARNING: ATEComm: Issue occurred in module IO_PORT on test bench TB-8 during test case TC-30",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-30 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:42] ERROR: ATEComm: Issue occurred in module CACHE_L2 on test bench TB-5 during test case TC-15",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-15 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-15.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:01:53] ERROR: APIService: Issue occurred in module CORE on test bench TB-4 during test case TC-28",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-28 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:10:58] WARNING: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-8 during test case TC-30",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-30 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:33:37] ERROR: ThermalSensor: Issue occurred in module CACHE_L2 on test bench TB-4 during test case TC-28",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-28 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:37:26] WARNING: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-7 during test case TC-20",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-20 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-20.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:15:17] ERROR: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-4 during test case TC-3",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-3 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:35:11] WARNING: SensorMonitor: Issue occurred in module NETWORK on test bench TB-8 during test case TC-18",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-18 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-18.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:05:36] WARNING: SensorMonitor: Issue occurred in module NETWORK on test bench TB-10 during test case TC-6",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-6 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:42:24] ERROR: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-7 during test case TC-1",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-1 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-1.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:34:25] ERROR: MemoryController: Issue occurred in module NETWORK on test bench TB-4 during test case TC-27",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-27 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-27.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:04] FATAL: ThermalSensor: Issue occurred in module NETWORK on test bench TB-9 during test case TC-3",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-3 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:25:06] WARNING: APIService: Issue occurred in module IO_PORT on test bench TB-4 during test case TC-8",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-8 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-8.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:22:38] FATAL: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-8 during test case TC-2",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-2 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:12:47] WARNING: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-5 during test case TC-27",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-27 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-27.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:11:44] WARNING: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-9 during test case TC-11",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-11 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:02:00] FATAL: SensorMonitor: Issue occurred in module CORE on test bench TB-4 during test case TC-24",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-24 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-24.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:17:54] FATAL: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-1 during test case TC-16",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-16 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:44:55] WARNING: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-4 during test case TC-26",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-26 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:38:45] FATAL: ATEComm: Issue occurred in module IO_PORT on test bench TB-2 during test case TC-12",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-12 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:57:04] WARNING: ATEComm: Issue occurred in module CACHE_L2 on test bench TB-4 during test case TC-4",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-4 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-4.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:01:00] ERROR: APIService: Issue occurred in module NETWORK on test bench TB-9 during test case TC-24",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-24 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-24.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:07:20] ERROR: SensorMonitor: Issue occurred in module CORE on test bench TB-4 during test case TC-11",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-11 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:37] FATAL: SensorMonitor: Issue occurred in module NETWORK on test bench TB-2 during test case TC-5",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-5 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-5.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:40:16] WARNING: ATEComm: Issue occurred in module CORE on test bench TB-10 during test case TC-1",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-1 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-1.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:23:24] ERROR: FirmwareLoader: Issue occurred in module CORE on test bench TB-5 during test case TC-28",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-28 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:44:39] FATAL: ThermalSensor: Issue occurred in module CACHE_L1 on test bench TB-9 during test case TC-22",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-22 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:28:20] WARNING: ATEComm: Issue occurred in module IO_PORT on test bench TB-7 during test case TC-1",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-1 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-1.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:17:08] WARNING: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-10 during test case TC-5",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-5 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-5.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:46] ERROR: FirmwareLoader: Issue occurred in module CACHE_L1 on test bench TB-1 during test case TC-11",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-11 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:33:30] FATAL: ThermalSensor: Issue occurred in module CORE on test bench TB-6 during test case TC-30",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-30 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:42] FATAL: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-7 during test case TC-5",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-5 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-5.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:42] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-10 during test case TC-30",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-30 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:51:37] FATAL: MemoryController: Issue occurred in module NETWORK on test bench TB-6 during test case TC-29",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-29 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-29.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:36:35] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-4 during test case TC-10",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-10 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-10.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:35:20] WARNING: ATEComm: Issue occurred in module NETWORK on test bench TB-5 during test case TC-3",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-3 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:45:16] WARNING: FirmwareLoader: Issue occurred in module CORE on test bench TB-1 during test case TC-30",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-30 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:48:33] WARNING: SensorMonitor: Issue occurred in module CORE on test bench TB-6 during test case TC-21",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-21 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-21.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:30:02] WARNING: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-9 during test case TC-13",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-13 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:30] FATAL: SensorMonitor: Issue occurred in module IO_PORT on test bench TB-4 during test case TC-20",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-20 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-20.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:55] WARNING: ATEComm: Issue occurred in module NETWORK on test bench TB-3 during test case TC-24",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-24 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-24.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:27:28] WARNING: ThermalSensor: Issue occurred in module CACHE_L1 on test bench TB-4 during test case TC-14",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-14 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-14.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:54:55] ERROR: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-2 during test case TC-25",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-25 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:27:17] ERROR: MemoryController: Issue occurred in module CORE on test bench TB-7 during test case TC-26",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-26 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:18:16] FATAL: MemoryController: Issue occurred in module IO_PORT on test bench TB-1 during test case TC-19",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-19 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:00:40] FATAL: ATEComm: Issue occurred in module CORE on test bench TB-2 during test case TC-22",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-22 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:47:16] FATAL: SensorMonitor: Issue occurred in module IO_PORT on test bench TB-10 during test case TC-28",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-28 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:06:54] WARNING: ThermalSensor: Issue occurred in module NETWORK on test bench TB-9 during test case TC-4",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-4 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-4.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:33:00] WARNING: APIService: Issue occurred in module CACHE_L1 on test bench TB-2 during test case TC-22",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-22 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:37:06] FATAL: MemoryController: Issue occurred in module IO_PORT on test bench TB-3 during test case TC-12",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-12 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:47:07] WARNING: MemoryController: Issue occurred in module CORE on test bench TB-1 during test case TC-18",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-18 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-18.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:56:15] WARNING: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-8 during test case TC-19",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-19 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:31:36] WARNING: APIService: Issue occurred in module CORE on test bench TB-6 during test case TC-22",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-22 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:27:52] WARNING: ATEComm: Issue occurred in module IO_PORT on test bench TB-5 during test case TC-3",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-3 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:47:06] ERROR: MemoryController: Issue occurred in module CORE on test bench TB-9 during test case TC-23",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-23 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-23.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:37:02] FATAL: ThermalSensor: Issue occurred in module CORE on test bench TB-4 during test case TC-14",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-14 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-14.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:53:36] WARNING: APIService: Issue occurred in module CORE on test bench TB-4 during test case TC-25",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-25 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:42:43] WARNING: FirmwareLoader: Issue occurred in module CORE on test bench TB-4 during test case TC-12",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-12 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:36:17] WARNING: SensorMonitor: Issue occurred in module NETWORK on test bench TB-6 during test case TC-28",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-28 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:05:53] ERROR: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-6 during test case TC-25",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-25 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:02:07] ERROR: APIService: Issue occurred in module CACHE_L2 on test bench TB-1 during test case TC-6",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-6 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:40:42] WARNING: APIService: Issue occurred in module IO_PORT on test bench TB-7 during test case TC-11",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-11 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:59] FATAL: SensorMonitor: Issue occurred in module NETWORK on test bench TB-10 during test case TC-18",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-18 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-18.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:38:40] ERROR: ThermalSensor: Issue occurred in module IO_PORT on test bench TB-9 during test case TC-9",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-9 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-9.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:41:51] FATAL: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-10 during test case TC-11",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-11 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:43:11] WARNING: MemoryController: Issue occurred in module CORE on test bench TB-3 during test case TC-16",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-16 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:38:18] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-10 during test case TC-26",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-26 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:38:36] WARNING: ATEComm: Issue occurred in module NETWORK on test bench TB-10 during test case TC-11",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-11 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:18:00] FATAL: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-2 during test case TC-21",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-21 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-21.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:00:57] ERROR: FirmwareLoader: Issue occurred in module NETWORK on test bench TB-2 during test case TC-13",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-13 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:07:10] ERROR: SensorMonitor: Issue occurred in module CORE on test bench TB-9 during test case TC-19",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-19 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:47:20] FATAL: SensorMonitor: Issue occurred in module IO_PORT on test bench TB-4 during test case TC-22",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-22 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:57:28] FATAL: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-4 during test case TC-25",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-25 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:22:23] WARNING: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-1 during test case TC-27",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-27 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-27.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:11:35] FATAL: SensorMonitor: Issue occurred in module CORE on test bench TB-10 during test case TC-13",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-13 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:19:16] WARNING: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-2 during test case TC-25",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-25 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:36:55] ERROR: APIService: Issue occurred in module CORE on test bench TB-1 during test case TC-6",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-6 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:31:22] FATAL: FirmwareLoader: Issue occurred in module CACHE_L2 on test bench TB-3 during test case TC-13",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-13 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:03:12] FATAL: SensorMonitor: Issue occurred in module IO_PORT on test bench TB-3 during test case TC-19",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-19 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 30 min"
+  },
+  {
+    "input": "[2026-02-22 08:35:46] FATAL: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-10 during test case TC-1",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-1 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-1.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:44:56] ERROR: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-10 during test case TC-7",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-7 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-7.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:56:03] FATAL: APIService: Issue occurred in module CACHE_L2 on test bench TB-7 during test case TC-21",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-21 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-21.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:39:10] WARNING: ThermalSensor: Issue occurred in module IO_PORT on test bench TB-3 during test case TC-3",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-3 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-3.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:55:14] ERROR: MemoryController: Issue occurred in module CACHE_L1 on test bench TB-1 during test case TC-13",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-13 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 17 min"
+  },
+  {
+    "input": "[2026-02-22 08:41:29] ERROR: FirmwareLoader: Issue occurred in module CORE on test bench TB-10 during test case TC-9",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-9 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-9.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:21:53] ERROR: MemoryController: Issue occurred in module CORE on test bench TB-7 during test case TC-24",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-24 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-24.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:29:03] WARNING: SensorMonitor: Issue occurred in module CACHE_L1 on test bench TB-8 during test case TC-22",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-22 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:36:59] ERROR: SensorMonitor: Issue occurred in module NETWORK on test bench TB-8 during test case TC-22",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-22 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 18 min"
+  },
+  {
+    "input": "[2026-02-22 08:12:19] FATAL: ThermalSensor: Issue occurred in module CORE on test bench TB-8 during test case TC-25",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-25 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:07:29] ERROR: SensorMonitor: Issue occurred in module NETWORK on test bench TB-7 during test case TC-29",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-29 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-29.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:21:54] WARNING: MemoryController: Issue occurred in module IO_PORT on test bench TB-6 during test case TC-10",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-10 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-10.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:52:21] WARNING: ThermalSensor: Issue occurred in module IO_PORT on test bench TB-8 during test case TC-26",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-26 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:28:38] FATAL: MemoryController: Issue occurred in module IO_PORT on test bench TB-5 during test case TC-9",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-9 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-9.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:33:22] WARNING: ATEComm: Issue occurred in module IO_PORT on test bench TB-9 during test case TC-28",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-28 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:47:53] ERROR: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-6 during test case TC-25",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-25 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:19] ERROR: ThermalSensor: Issue occurred in module NETWORK on test bench TB-6 during test case TC-2",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-2 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:49:29] WARNING: ThermalSensor: Issue occurred in module NETWORK on test bench TB-5 during test case TC-15",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-15 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-15.\nEstimated Time Saved: 26 min"
+  },
+  {
+    "input": "[2026-02-22 08:45:45] FATAL: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-8 during test case TC-16",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-16 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 12 min"
+  },
+  {
+    "input": "[2026-02-22 08:58:39] ERROR: SensorMonitor: Issue occurred in module CORE on test bench TB-8 during test case TC-1",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-1 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-1.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:53:37] WARNING: SensorMonitor: Issue occurred in module NETWORK on test bench TB-10 during test case TC-22",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-22 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-22.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:57:49] ERROR: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-7 during test case TC-12",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-12 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 22 min"
+  },
+  {
+    "input": "[2026-02-22 08:39:03] WARNING: APIService: Issue occurred in module CACHE_L2 on test bench TB-9 during test case TC-19",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-19 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:21:33] ERROR: MemoryController: Issue occurred in module CACHE_L2 on test bench TB-10 during test case TC-12",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-12 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-12.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:07:08] FATAL: MemoryController: Issue occurred in module NETWORK on test bench TB-9 during test case TC-6",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-6 on TB-9, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-9, check for resource usage or configuration errors, and retry the test case TC-6.\nEstimated Time Saved: 23 min"
+  },
+  {
+    "input": "[2026-02-22 08:59:38] WARNING: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-5 during test case TC-29",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-29 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-29.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:28:40] ERROR: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-3 during test case TC-7",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-7 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-7.\nEstimated Time Saved: 28 min"
+  },
+  {
+    "input": "[2026-02-22 08:04:02] WARNING: APIService: Issue occurred in module NETWORK on test bench TB-4 during test case TC-19",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-19 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-19.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:16:26] ERROR: ATEComm: Issue occurred in module NETWORK on test bench TB-1 during test case TC-30",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-30 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 14 min"
+  },
+  {
+    "input": "[2026-02-22 08:50:08] FATAL: SensorMonitor: Issue occurred in module CACHE_L2 on test bench TB-4 during test case TC-4",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-4 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-4.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:54:39] FATAL: ThermalSensor: Issue occurred in module CACHE_L1 on test bench TB-5 during test case TC-16",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-16 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-16.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:26:28] ERROR: SensorMonitor: Issue occurred in module CORE on test bench TB-2 during test case TC-30",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-30 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 21 min"
+  },
+  {
+    "input": "[2026-02-22 08:34:31] FATAL: MemoryController: Issue occurred in module NETWORK on test bench TB-1 during test case TC-20",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-20 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-20.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:39:08] ERROR: ATEComm: Issue occurred in module CORE on test bench TB-6 during test case TC-30",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-30 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-30.\nEstimated Time Saved: 20 min"
+  },
+  {
+    "input": "[2026-02-22 08:11:50] FATAL: ATEComm: Issue occurred in module CORE on test bench TB-2 during test case TC-7",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-7 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-7.\nEstimated Time Saved: 27 min"
+  },
+  {
+    "input": "[2026-02-22 08:05:22] FATAL: APIService: Issue occurred in module CACHE_L1 on test bench TB-2 during test case TC-17",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-17 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-17.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:09:08] FATAL: ATEComm: Issue occurred in module CORE on test bench TB-2 during test case TC-25",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-25 on TB-2, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-2, check for resource usage or configuration errors, and retry the test case TC-25.\nEstimated Time Saved: 11 min"
+  },
+  {
+    "input": "[2026-02-22 08:50:27] ERROR: MemoryController: Issue occurred in module CACHE_L2 on test bench TB-4 during test case TC-8",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-8 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-8.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:15:59] FATAL: APIService: Issue occurred in module CACHE_L2 on test bench TB-5 during test case TC-21",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-21 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-21.\nEstimated Time Saved: 15 min"
+  },
+  {
+    "input": "[2026-02-22 08:23:10] WARNING: APIService: Issue occurred in module CORE on test bench TB-10 during test case TC-13",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-13 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-13.\nEstimated Time Saved: 19 min"
+  },
+  {
+    "input": "[2026-02-22 08:11:13] WARNING: ThermalSensor: Issue occurred in module CACHE_L2 on test bench TB-8 during test case TC-26",
+    "output": "Suspected Error: CACHE_L2 may have encountered a fault or high load during TC-26 on TB-8, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L2 and test bench TB-8, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:54:26] WARNING: APIService: Issue occurred in module CACHE_L1 on test bench TB-6 during test case TC-29",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-29 on TB-6, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-6, check for resource usage or configuration errors, and retry the test case TC-29.\nEstimated Time Saved: 25 min"
+  },
+  {
+    "input": "[2026-02-22 08:54:31] ERROR: ThermalSensor: Issue occurred in module NETWORK on test bench TB-5 during test case TC-26",
+    "output": "Suspected Error: NETWORK may have encountered a fault or high load during TC-26 on TB-5, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect NETWORK and test bench TB-5, check for resource usage or configuration errors, and retry the test case TC-26.\nEstimated Time Saved: 29 min"
+  },
+  {
+    "input": "[2026-02-22 08:02:47] WARNING: ThermalSensor: Issue occurred in module CACHE_L1 on test bench TB-1 during test case TC-29",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-29 on TB-1, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-1, check for resource usage or configuration errors, and retry the test case TC-29.\nEstimated Time Saved: 24 min"
+  },
+  {
+    "input": "[2026-02-22 08:09:10] WARNING: APIService: Issue occurred in module CORE on test bench TB-7 during test case TC-2",
+    "output": "Suspected Error: CORE may have encountered a fault or high load during TC-2 on TB-7, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CORE and test bench TB-7, check for resource usage or configuration errors, and retry the test case TC-2.\nEstimated Time Saved: 10 min"
+  },
+  {
+    "input": "[2026-02-22 08:28:41] WARNING: ATEComm: Issue occurred in module CACHE_L1 on test bench TB-4 during test case TC-28",
+    "output": "Suspected Error: CACHE_L1 may have encountered a fault or high load during TC-28 on TB-4, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect CACHE_L1 and test bench TB-4, check for resource usage or configuration errors, and retry the test case TC-28.\nEstimated Time Saved: 16 min"
+  },
+  {
+    "input": "[2026-02-22 08:52:40] WARNING: FirmwareLoader: Issue occurred in module IO_PORT on test bench TB-10 during test case TC-8",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-8 on TB-10, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-10, check for resource usage or configuration errors, and retry the test case TC-8.\nEstimated Time Saved: 13 min"
+  },
+  {
+    "input": "[2026-02-22 08:30:10] FATAL: SensorMonitor: Issue occurred in module IO_PORT on test bench TB-3 during test case TC-11",
+    "output": "Suspected Error: IO_PORT may have encountered a fault or high load during TC-11 on TB-3, possibly due to resource limits or configuration issues.\nSuggested Action: Inspect IO_PORT and test bench TB-3, check for resource usage or configuration errors, and retry the test case TC-11.\nEstimated Time Saved: 30 min"
+  }
+]

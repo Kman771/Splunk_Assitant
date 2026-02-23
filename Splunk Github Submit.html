@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Illinois Instruments – Splunk Triage</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0e1117; --panel: #141820; --sidebar: #111620;
+      --border: #1e2738; --accent: #00a3e0; --red: #e03e3e;
+      --orange: #e07800; --yellow: #f5c400; --green: #00c48c;
+      --text: #c9d1e0; --muted: #4a5470;
+      --mono: 'JetBrains Mono', monospace; --sans: 'DM Sans', sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; overflow: hidden; }
+    body { background: var(--bg); color: var(--text); font-family: var(--sans); display: flex; flex-direction: column; }
+
+    .topbar { height: 50px; background: var(--panel); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 20px; flex-shrink: 0; }
+    .logo { display: flex; align-items: center; gap: 10px; }
+    .logo-mark { width: 28px; height: 28px; background: linear-gradient(135deg, #1a6abf, #0d4a8a); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 11px; font-weight: 700; color: white; }
+    .logo-name { font-size: 14px; font-weight: 600; color: white; }
+    .logo-name span { color: #4da6e8; }
+    .logo-sub { font-size: 10px; color: var(--muted); margin-left: 6px; }
+    .topbar-right { display: flex; align-items: center; gap: 12px; }
+    .live-pill { background: rgba(0,196,140,0.08); border: 1px solid rgba(0,196,140,0.25); color: var(--green); font-size: 10px; font-family: var(--mono); padding: 3px 10px; border-radius: 20px; display: flex; align-items: center; gap: 5px; }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: blink 1.4s ease infinite; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.25} }
+    .trigger-btn { background: linear-gradient(135deg, #1a6abf, #0d4a8a); border: none; border-radius: 7px; padding: 8px 18px; color: white; font-family: var(--sans); font-size: 12px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .trigger-btn:hover { transform: translateY(-1px); }
+
+    .layout { display: flex; flex: 1; overflow: hidden; }
+    .feed-col { flex: 1; display: flex; flex-direction: column; overflow: hidden; border-right: 1px solid var(--border); }
+    .feed-header { padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--border); font-size: 10px; color: var(--muted); font-family: var(--mono); flex-shrink: 0; }
+    .feed-scroll { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+    .feed-scroll::-webkit-scrollbar { width: 4px; }
+    .feed-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .empty-state { text-align: center; color: var(--muted); font-size: 12px; padding: 60px 20px; border: 1px dashed var(--border); border-radius: 10px; line-height: 1.8; }
+    .empty-state strong { display: block; color: var(--text); margin-bottom: 6px; font-size: 13px; }
+
+    .error-card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; cursor: pointer; transition: all 0.15s; animation: slideIn 0.2s ease; border-left: 3px solid transparent; }
+    @keyframes slideIn { from { opacity:0; transform:translateY(-6px); } to { opacity:1; transform:translateY(0); } }
+    .error-card:hover { background: #181f2e; }
+    .error-card.selected { border-left-color: var(--accent); background: rgba(0,163,224,0.06); }
+    .card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; flex-wrap: wrap; }
+    .sev-badge { font-size: 9px; font-weight: 700; font-family: var(--mono); padding: 2px 8px; border-radius: 3px; letter-spacing: 0.5px; }
+    .sev-badge.FATAL   { background: rgba(224,62,62,0.15);  color: var(--red);    border: 1px solid rgba(224,62,62,0.25); }
+    .sev-badge.ERROR   { background: rgba(224,120,0,0.15);  color: var(--orange); border: 1px solid rgba(224,120,0,0.25); }
+    .sev-badge.WARNING { background: rgba(245,196,0,0.1);   color: var(--yellow); border: 1px solid rgba(245,196,0,0.2); }
+    .card-component { font-size: 10px; color: var(--accent); font-family: var(--mono); background: rgba(0,163,224,0.08); padding: 2px 7px; border-radius: 3px; }
+    .card-module { font-size: 10px; color: var(--muted); font-family: var(--mono); }
+    .card-host   { font-size: 10px; color: var(--muted); font-family: var(--mono); }
+    .card-time   { font-size: 10px; color: var(--muted); font-family: var(--mono); margin-left: auto; }
+    .card-message { font-family: var(--mono); font-size: 11px; color: var(--text); line-height: 1.65; }
+
+    .triage-col { width: 400px; flex-shrink: 0; background: var(--sidebar); display: flex; flex-direction: column; overflow: hidden; }
+    .triage-header { padding: 14px 16px; border-bottom: 1px solid var(--border); flex-shrink: 0; }
+    .triage-title { font-size: 13px; font-weight: 600; color: white; display: flex; align-items: center; gap: 8px; margin-bottom: 2px; }
+    .triage-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .triage-subtitle { font-size: 10px; color: var(--muted); font-family: var(--mono); }
+    .model-pill { display: inline-flex; align-items: center; gap: 4px; background: rgba(0,163,224,0.08); border: 1px solid rgba(0,163,224,0.2); color: var(--accent); font-size: 9px; font-family: var(--mono); padding: 2px 8px; border-radius: 10px; margin-top: 6px; }
+    .triage-scroll { flex: 1; overflow-y: auto; padding: 16px; }
+    .triage-scroll::-webkit-scrollbar { width: 4px; }
+    .triage-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .idle-state { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center; color: var(--muted); padding: 30px; }
+    .idle-icon { width: 48px; height: 48px; border-radius: 12px; background: rgba(0,163,224,0.08); border: 1px solid rgba(0,163,224,0.15); display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 14px; }
+    .idle-state strong { color: var(--text); display: block; margin-bottom: 6px; font-size: 13px; }
+    .idle-state p { font-size: 12px; line-height: 1.7; }
+
+    .loading-state { display: none; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 14px; }
+    .spinner-ring { width: 36px; height: 36px; border: 3px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .loading-text { font-size: 12px; color: var(--muted); font-family: var(--mono); }
+
+    .result-state { display: none; flex-direction: column; gap: 12px; }
+    .output-block { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    .output-block-header { padding: 8px 14px; border-bottom: 1px solid var(--border); font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-family: var(--mono); display: flex; align-items: center; gap: 7px; }
+    .output-block-header.error-header  { color: var(--red);    background: rgba(224,62,62,0.07); }
+    .output-block-header.action-header { color: var(--accent); background: rgba(0,163,224,0.07); }
+    .output-block-header.time-header   { color: var(--green);  background: rgba(0,196,140,0.07); }
+    .output-block-body { padding: 12px 14px; font-size: 12px; color: var(--text); line-height: 1.7; }
+    .time-highlight { font-size: 28px; font-weight: 700; font-family: var(--mono); color: var(--green); display: block; margin-bottom: 4px; }
+    .time-sub { font-size: 11px; color: var(--muted); }
+    .sev-pill { display: inline-flex; align-items: center; gap: 5px; font-size: 9px; font-weight: 700; font-family: var(--mono); padding: 2px 8px; border-radius: 3px; margin-bottom: 8px; }
+    .sev-pill.FATAL   { background: rgba(224,62,62,0.15);  color: var(--red);    border: 1px solid rgba(224,62,62,0.25); }
+    .sev-pill.ERROR   { background: rgba(224,120,0,0.15);  color: var(--orange); border: 1px solid rgba(224,120,0,0.25); }
+    .sev-pill.WARNING { background: rgba(245,196,0,0.1);   color: var(--yellow); border: 1px solid rgba(245,196,0,0.2); }
+    .sev-pill.INFO    { background: rgba(0,163,224,0.1);   color: var(--accent); border: 1px solid rgba(0,163,224,0.2); }
+
+    .error-state { display: none; background: rgba(224,62,62,0.08); border: 1px solid rgba(224,62,62,0.2); border-radius: 7px; padding: 14px; font-size: 11px; color: var(--red); line-height: 1.7; }
+    .error-state code { display: block; margin-top: 8px; font-family: var(--mono); font-size: 10px; opacity: 0.7; word-break: break-all; }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">
+    <div class="logo-mark">II</div>
+    <div class="logo-name"><span>Illinois</span> Instruments</div>
+    <div class="logo-sub">· Splunk Enterprise · prod-hardware-logs</div>
+  </div>
+  <div class="topbar-right">
+    <div class="live-pill"><div class="live-dot"></div> LIVE</div>
+    <button class="trigger-btn" onclick="triggerError()">⚡ Generate Error</button>
+  </div>
+</div>
+
+<div class="layout">
+
+  <div class="feed-col">
+    <div class="feed-header">
+      index=ii-prod-logs | search level=ERROR OR WARNING OR FATAL | table _time component module host message
+    </div>
+    <div class="feed-scroll" id="feedScroll">
+      <div class="empty-state" id="emptyState">
+        <strong>No events yet</strong>
+        Click "Generate Error" to simulate incoming hardware events<br>from the Illinois Instruments production pipeline
+      </div>
+    </div>
+  </div>
+
+  <div class="triage-col">
+    <div class="triage-header">
+      <div class="triage-title"><div class="triage-dot"></div>Triage Assistant</div>
+      <div class="triage-subtitle">Powered by Llama 3.1 · Click any error to analyze</div>
+      <div class="model-pill">● meta-llama/Llama-3.1-8B-Instant</div>
+    </div>
+    <div class="triage-scroll" id="triageScroll">
+      <div class="idle-state" id="idleState">
+        <div class="idle-icon">🔍</div>
+        <div>
+          <strong>No error selected</strong>
+          <p>Generate an error and click a card.<br>The AI will identify the problem and<br>tell the intern exactly what to do.</p>
+        </div>
+      </div>
+      <div class="loading-state" id="loadingState">
+        <div class="spinner-ring"></div>
+        <div class="loading-text">Analyzing with Llama 3.1...</div>
+      </div>
+      <div class="result-state" id="resultState"></div>
+      <div class="error-state" id="errorState"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  // ── SWAP YOUR GROQ KEY HERE ──
+  const API_KEY = "";//Taken out for privacy
+  const API_URL = "https://api.groq.com/openai/v1/chat/completions";
+  const MODEL   = "llama-3.1-8b-instant";
+
+  const SYSTEM_PROMPT = `You are a senior hardware/firmware engineer at Illinois Instruments, a semiconductor and embedded systems company similar to Texas Instruments. An intern is triaging a Splunk error from the production hardware pipeline.
+
+Analyze the error and respond ONLY in this exact JSON format with no extra text, markdown, or code blocks:
+{
+  "severity": "FATAL|ERROR|WARNING|INFO",
+  "error_summary": "One clear sentence describing what went wrong and which component failed",
+  "suggested_action": "Concrete step-by-step instructions the intern should follow right now to address this error. Be specific.",
+  "time_saved_minutes": 30
+}
+
+For time_saved_minutes estimate how many minutes of manual debugging this just saved the intern (range: 15-90).`;
+
+  const components = ["MemoryController","FirmwareLoader","ATEComm","APIService","SensorMonitor","ThermalSensor"];
+  const error_types = ["ERROR","WARNING","FATAL"];
+  const modules = ["CACHE_L1","CACHE_L2","CORE","IO_PORT","NETWORK"];
+  const hosts = ["ii-node-01","ii-node-02","ate-rack-03","dsp-unit-07","test-rig-04","ii-server-12"];
+
+  function randHex(n) { return [...Array(n)].map(()=>Math.floor(Math.random()*16).toString(16).toUpperCase()).join(''); }
+  function randInt(a,b) { return Math.floor(Math.random()*(b-a+1))+a; }
+  function pick(arr) { return arr[Math.floor(Math.random()*arr.length)]; }
+  function getTime() { const n=new Date(); return n.toLocaleTimeString('en-US',{hour12:false})+'.'+String(n.getMilliseconds()).padStart(3,'0'); }
+
+  const messageTemplates = {
+    MemoryController: [
+      (mod,sev)=>`[${sev}] MemoryController::${mod} — ECC uncorrectable read error at addr 0xFF${randHex(6)}. Bit flip detected, data integrity compromised. Bank marked offline.`,
+      (mod,sev)=>`[${sev}] MemoryController::${mod} — DMA write timeout after 3000ms. Transfer stalled on channel ${randInt(0,7)}. Retry limit exceeded (max=5). Controller halted.`,
+      (mod,sev)=>`[${sev}] MemoryController::${mod} — Parity check failed. Expected=0x${randHex(4)} Actual=0x${randHex(4)}. Memory bank ${randInt(0,3)} flagged bad. Remapping required.`,
+    ],
+    FirmwareLoader: [
+      (mod,sev)=>`[${sev}] FirmwareLoader::${mod} — Image CRC mismatch. Expected=0x${randHex(8)} Got=0x${randHex(8)}. Signature verification failed. Boot sequence aborted.`,
+      (mod,sev)=>`[${sev}] FirmwareLoader::${mod} — Flash write error at sector ${randInt(0,255)}. P/E cycle count=${randInt(9800,12000)} exceeds limit=10000. Block worn out.`,
+      (mod,sev)=>`[${sev}] FirmwareLoader::${mod} — Rollback attempt blocked. Current=v${randInt(2,4)}.${randInt(0,9)}.${randInt(0,9)} Target=v0.9.1. Downgrade policy violation.`,
+    ],
+    ATEComm: [
+      (mod,sev)=>`[${sev}] ATEComm::${mod} — JTAG link lost on DUT ID ${randInt(100,999)}. TAP controller unresponsive after ${randInt(3,10)} retries. Check probe seating on J${randInt(1,8)}.`,
+      (mod,sev)=>`[${sev}] ATEComm::${mod} — Test vector mismatch on pin P${randInt(0,63)}. Expected=HIGH Received=LOW. Possible short on net. Aborting test sequence.`,
+      (mod,sev)=>`[${sev}] ATEComm::${mod} — ATE handshake timeout. No ACK from DUT after ${randInt(500,5000)}ms. Instrument may be in fault state. Power cycle recommended.`,
+    ],
+    APIService: [
+      (mod,sev)=>`[${sev}] APIService::${mod} — HTTP 503 from calibration endpoint /api/v2/calibrate/chip. Upstream unreachable. Retries=3 exhausted. Failover triggered.`,
+      (mod,sev)=>`[${sev}] APIService::${mod} — Telemetry ingestion rate limit exceeded. Queue depth=${randInt(1000,9999)} msgs. Dropping oldest events. Backpressure applied.`,
+      (mod,sev)=>`[${sev}] APIService::${mod} — JWT expired for device-agent-${randInt(10,99)}. Token exp=${randInt(1700000000,1800000000)} < now. Re-auth required. Requests rejected.`,
+    ],
+    SensorMonitor: [
+      (mod,sev)=>`[${sev}] SensorMonitor::${mod} — Sensor SNS-${randInt(100,999)} out of range. Value=${randInt(200,999)} (valid: 0–150). Hardware fault suspected. Isolating unit.`,
+      (mod,sev)=>`[${sev}] SensorMonitor::${mod} — Polling interval missed. Last reading ${randInt(30,300)}s ago, watchdog threshold=25s. Sensor ${randInt(1,16)} unresponsive.`,
+      (mod,sev)=>`[${sev}] SensorMonitor::${mod} — Calibration drift on unit ${randInt(1,20)}. Offset delta=${randInt(5,40)}mV exceeds tolerance ±3mV. Recalibration required.`,
+    ],
+    ThermalSensor: [
+      (mod,sev)=>`[${sev}] ThermalSensor::${mod} — Junction temp critical on die ${randInt(0,7)}: ${randInt(95,130)}°C (limit=90°C). Thermal throttling engaged. Ambient=${randInt(35,55)}°C.`,
+      (mod,sev)=>`[${sev}] ThermalSensor::${mod} — Thermal runaway detected. Rise rate=${randInt(5,20)}°C/sec. Emergency shutdown initiated. Check heatsink on slot ${randInt(1,4)}.`,
+      (mod,sev)=>`[${sev}] ThermalSensor::${mod} — Fan RPM below threshold: ${randInt(0,800)} RPM (min=1200). Cooling failure on rail ${randInt(1,4)}. Check fan connector and PSU.`,
+    ],
+  };
+
+  let logs = [], selectedId = null;
+
+  function triggerError() {
+    const component = pick(components);
+    const error_type = pick(error_types);
+    const module = pick(modules);
+    const host = pick(hosts);
+    const message = pick(messageTemplates[component])(module, error_type);
+    logs.unshift({ id: Date.now(), component, error_type, module, host, message, time: getTime() });
+    renderFeed();
+  }
+
+  function renderFeed() {
+    document.getElementById('feedScroll').innerHTML = logs.map(log => `
+      <div class="error-card ${selectedId===log.id?'selected':''}" onclick="selectCard(${log.id})">
+        <div class="card-top">
+          <span class="sev-badge ${log.error_type}">${log.error_type}</span>
+          <span class="card-component">${log.component}</span>
+          <span class="card-module">${log.module}</span>
+          <span class="card-host">· ${log.host}</span>
+          <span class="card-time">${log.time}</span>
+        </div>
+        <div class="card-message">${log.message}</div>
+      </div>
+    `).join('');
+  }
+
+  function selectCard(id) {
+    if (selectedId === id) return;
+    selectedId = id;
+    renderFeed();
+    analyzeError(logs.find(l => l.id === id));
+  }
+
+  function setState(state) {
+    document.getElementById('idleState').style.display    = state==='idle'    ? 'flex'  : 'none';
+    document.getElementById('loadingState').style.display = state==='loading' ? 'flex'  : 'none';
+    document.getElementById('resultState').style.display  = state==='result'  ? 'flex'  : 'none';
+    document.getElementById('errorState').style.display   = state==='error'   ? 'block' : 'none';
+  }
+
+  async function analyzeError(entry) {
+    setState('loading');
+    try {
+      const res = await fetch(API_URL, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${API_KEY}`
+        },
+        body: JSON.stringify({
+          model: MODEL,
+          messages: [
+            { role: 'system', content: SYSTEM_PROMPT },
+            { role: 'user',   content: `Analyze this error log:\n${entry.message}` }
+          ],
+          temperature: 0.3,
+          max_tokens: 500
+        })
+      });
+
+      if (!res.ok) {
+        const err = await res.json();
+        throw new Error(err.error?.message || `HTTP ${res.status}`);
+      }
+
+      const data = await res.json();
+      const raw = data.choices[0].message.content;
+      const jsonMatch = raw.match(/\{[\s\S]*\}/);
+      if (!jsonMatch) throw new Error('Model did not return valid JSON');
+
+      renderResult(JSON.parse(jsonMatch[0]), entry);
+      setState('result');
+
+    } catch(err) {
+      document.getElementById('errorState').innerHTML = `
+        <strong>⚠ Error</strong>
+        <code>${err.message}</code>
+      `;
+      setState('error');
+    }
+  }
+
+  function renderResult(result, entry) {
+    const sev = result.severity || entry.error_type || 'ERROR';
+    const minutes = result.time_saved_minutes || 30;
+    document.getElementById('resultState').innerHTML = `
+      <div class="output-block">
+        <div class="output-block-header error-header">🔴 Error</div>
+        <div class="output-block-body">
+          <div class="sev-pill ${sev}">${sev}</div>
+          <div>${result.error_summary || entry.message}</div>
+        </div>
+      </div>
+      <div class="output-block">
+        <div class="output-block-header action-header">⚡ Suggested Action</div>
+        <div class="output-block-body">${result.suggested_action || '—'}</div>
+      </div>
+      <div class="output-block">
+        <div class="output-block-header time-header">⏱ Time Saved</div>
+        <div class="output-block-body">
+          <span class="time-highlight">${minutes} min</span>
+          <span class="time-sub">estimated debugging time saved for this intern</span>
+        </div>
+      </div>
+    `;
+  }
+</script>
+</body>
+</html>
